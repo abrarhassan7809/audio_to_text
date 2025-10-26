@@ -1,0 +1,9 @@
+veve
+.venv
+__pycache__
+.idea
+japn-audio2.mp3
+extracted_data.txt
+extracted_data2.txt
+extracted_data3.txt
+temp_chunk_18.wav
